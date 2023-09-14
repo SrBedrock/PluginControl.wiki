@@ -19,4 +19,4 @@
 
 Allows you to customize the message sent to the player when the `disallow-player-login` action is enabled.
 
-Can be customized using `&#<hex>` code or legacy color codes (no MiniMessage support).
+Can be customized using only [MiniMessage format](https://docs.advntr.dev/minimessage/format.html)
