@@ -2,6 +2,12 @@
 
 Change the message formatting using only [MiniMessage](https://webui.advntr.dev/)
 
+### Kick Message
+
+Allows you to customize the message sent to the player when the `disallow-player-login` action is enabled.
+
+Can be customized using only [MiniMessage format](https://docs.advntr.dev/minimessage/format.html)
+
 ### Placeholders
 
 | Placeholder      | Usage                                                                                     |
