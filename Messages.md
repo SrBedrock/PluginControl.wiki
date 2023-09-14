@@ -1,6 +1,6 @@
 ## Messages
 
-Change the message formatting using [MiniMessage](https://webui.advntr.dev/)
+Change the message formatting using only [MiniMessage](https://webui.advntr.dev/)
 
 ### Placeholders
 
