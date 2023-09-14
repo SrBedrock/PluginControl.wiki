@@ -3,7 +3,6 @@
 |----------------|--------------------------------------------------------------------------------|
 | `enabled`      | Whether the plugin is enabled or not.                                          |
 | `action`       | [Action to take if all listed plugins are not enabled.](#actions)              |
-| `kick-message` | Message sent to the player when the `disallow-player-login` action is enabled. | 
 | `plugins`      | List of plugins to be enabled when the server starts.                          |
 | `groups`       | List of groups to be enabled when the server starts.                           |
 
