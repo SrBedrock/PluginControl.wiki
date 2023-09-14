@@ -17,10 +17,5 @@ plugin names as needed.
 **Note: This plugin needs Java 17 to work.**
 
 - [Configuration](https://github.com/SrBedrock/PluginControl/wiki/Configuration)
-  - [Actions](https://github.com/SrBedrock/PluginControl/wiki/Configuration#actions)
-
 - [Commands](https://github.com/SrBedrock/PluginControl/wiki/Commands)
-
 - [Messages](https://github.com/SrBedrock/PluginControl/wiki/Messages)
-  - [Placeholders](https://github.com/SrBedrock/PluginControl/wiki/Messages#placeholders)
-  - [Default values](https://github.com/SrBedrock/PluginControl/wiki/Messages#default-langyml)
