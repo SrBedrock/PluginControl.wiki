@@ -1,3 +1,4 @@
 - [Configuration](https://github.com/SrBedrock/PluginControl/wiki/Configuration)
 - [Commands](https://github.com/SrBedrock/PluginControl/wiki/Commands)
 - [Messages](https://github.com/SrBedrock/PluginControl/wiki/Messages)
+- [Permissions](https://github.com/SrBedrock/PluginControl/wiki/Permissions)
