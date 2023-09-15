@@ -1,0 +1,4 @@
+# Groups
+
+## How groups works
+
