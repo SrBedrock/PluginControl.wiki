@@ -7,7 +7,7 @@ Main Command `/plugincontrol` - Aliases: `/pc` and `/pcontrol`
 | `/pc add <plugin-name>`                       | Add a plugin to the list.         |
 | `/pc remove <plugin-name>`                    | Remove a plugin from the list.    |
 | `/pc action`                                  | Check the current action.         |
-| `/pc action <action-type>`                    | Set the action to take.           |
+| `/pc action <action-type>`                    | [Set the action to take.](https://github.com/SrBedrock/PluginControl/wiki/Configuration#actions) |
 | `/pc group create <group-name>`               | Create a group                    |
 | `/pc group delete <group-name>`               | Remove a group                    |
 | `/pc group list`                              | List all groups                   |
