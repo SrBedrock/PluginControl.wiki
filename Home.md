@@ -11,9 +11,3 @@ Welcome to the PluginControl wiki!
 5. Add plugins to the list using `/plugincontrol add <plugin-name>`.
 6. Enable the plugin by running `/plugincontrol enable`.
 7. Reload the plugin config and lang file with `/plugincontrol reload`.
-
-- [Configuration](https://github.com/SrBedrock/PluginControl/wiki/Configuration)
-- [Commands](https://github.com/SrBedrock/PluginControl/wiki/Commands)
-- [Messages](https://github.com/SrBedrock/PluginControl/wiki/Messages)
-- [Permissions](https://github.com/SrBedrock/PluginControl/wiki/Permissions)
-- [Groups](https://github.com/SrBedrock/PluginControl/wiki/Groups)
