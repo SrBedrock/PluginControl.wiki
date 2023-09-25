@@ -1,4 +1,4 @@
-# Configuration
+
 | Option         | Description                                                                    |
 |----------------|--------------------------------------------------------------------------------|
 | `enabled`      | Whether the plugin is enabled or not.                                          |
