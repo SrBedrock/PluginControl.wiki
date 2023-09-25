@@ -1,4 +1,4 @@
-## Permissions
+# Permissions
 
 | Permissions            | Description                                    | Default |
 |------------------------|------------------------------------------------|---------|
