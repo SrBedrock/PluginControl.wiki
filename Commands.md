@@ -14,7 +14,7 @@ Main Command `/plugincontrol` - Aliases: `/pc` and `/pcontrol`
 | `/pc group add <group-name> <plugin-name>`    | Add a plugin into a group         |       
 | `/pc group remove <group-name> <plugin-name>` | Remove a plugin from a group      | 
 | `/pc group list <group-name>`                 | List all plugins in a group       |             
-| `/pc group help`                              | Show the group help'              |
+| `/pc group help`                              | Show the group help               |
 | `/pc kick-message`                            | Check the current kick message.   |
 | `/pc kick-message <message>`                  | Set the kick message.             |
 | `/pc enable`                                  | Enable PluginControl.             |
