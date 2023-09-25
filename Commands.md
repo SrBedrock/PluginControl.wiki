@@ -1,4 +1,4 @@
-## Commands
+# Commands
 
 Main Command `/plugincontrol` - Aliases: `/pc` and `/pcontrol`
 
