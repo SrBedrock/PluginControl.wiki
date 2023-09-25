@@ -1,8 +1,6 @@
-## How groups works
-
 The plugin features a grouping system for plugins. Users can create, modify, and view groups using specific commands. When all the plugins within a defined group are deactivated, and the PluginControl is activated, a [specified action](https://github.com/SrBedrock/PluginControl/wiki/Configuration#actions) will be triggered. However, if at least one plugin within that group remains active, no action will be taken.
 
-## Command guide
+## Commands
 
 - `/pc group create <group-name>`: Creates a new group.
 - `/pc group delete <group-name>`: Deletes a specified group.
