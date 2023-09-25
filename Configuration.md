@@ -1,4 +1,4 @@
-### Configuration
+# Configuration
 | Option         | Description                                                                    |
 |----------------|--------------------------------------------------------------------------------|
 | `enabled`      | Whether the plugin is enabled or not.                                          |
@@ -6,7 +6,7 @@
 | `plugins`      | List of plugins to be enabled when the server starts.                          |
 | `groups`       | [List of groups to be enabled when the server starts.](https://github.com/SrBedrock/PluginControl/wiki/Groups) |
 
-### Actions
+## Actions
 
 | Action Type             | Description                                                                           |
 |-------------------------|---------------------------------------------------------------------------------------|
