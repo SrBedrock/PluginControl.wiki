@@ -1,12 +1,12 @@
-## Messages
+# Messages
 
 Change the message formatting using only [MiniMessage](https://webui.advntr.dev/)
 
-### Kick Message
+## Kick Message
 
 Allows you to customize the message sent to the player when the `disallow-player-login` action is enabled.
 
-### Default lang.yml
+## Default lang.yml
 
 ```yaml
 prefix: '<dark_gray>[<red>PluginControl<dark_gray>]'
