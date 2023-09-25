@@ -1,5 +1,3 @@
-# Messages
-
 Change the message formatting using only [MiniMessage](https://webui.advntr.dev/)
 
 ## Kick Message
