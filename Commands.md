@@ -21,9 +21,11 @@ Main Command `/plugincontrol` - Aliases: `/pc` and `/pcontrol`
 | `/pc disable`                                 | Disable PluginControl.               |
 | `/pc toggle`                                  | Toggle PluginControl on or off.      |
 | `/pc list`                                    | List all plugins in the list.        |
+| `/pc check`                                   | Checks if required plugins are activated. |
+| `/pc check-depend <plugin>`                   | Check which plugins depend or softdepend on a plugin. |
 | `/pc reload`                                  | Reload the config and lang files.    |
 | `/pc help`                                    | Show the list of commands.           |
 
 Please note that the `<plugin-name>`, `<action-type>`, `<group-name>`
 and `<message>` placeholders should be replaced with the specific
-plugin name and kick message, respectively, as required.
+plugin name, action type, group name and kick message, respectively, as required.
