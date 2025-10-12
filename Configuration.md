@@ -13,3 +13,17 @@
 | `log-to-console`        | Sends a warning (`log-to-console` inside lang.yaml) in the console.                   |
 | `disallow-player-login` | Block player from enter the server with a message (`kick-message` inside config.yml). |
 | `shutdown-server`       | Shutdown the server with a warning (`disabling-server` inside lang.yml).              |
+
+## Default config.yml
+
+```yaml
+update-notifier: false
+enabled: false
+# Action to take if all listed plugins are not enabled.
+# log-to-console
+# disallow-player-login
+# shutdown-server
+action: log-to-console
+plugins: [ ]
+groups: { }
+```
